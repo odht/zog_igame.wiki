@@ -1,11 +1,11 @@
 # 命令
 
-安装：npm install -g jsdoc
+安装：npm install -g jsdoc  
 使用：jsdoc -c ./config/jsdoc.conf.js  这个文件的配置说明参考网络
 
 
 # 命令名描述
-```
+```js
 @param @argument    指定参数名和说明来描述一个函数参数
 @returns            描述函数的返回值
 @class              提供类的有关信息，用在构造函数的文档中
