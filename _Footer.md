@@ -1,1 +1,1 @@
-Footer:这里添加 wiki 的常用链接1。
+Footer:这里添加 wiki 的常用链接。
